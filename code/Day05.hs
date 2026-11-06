@@ -46,7 +46,9 @@ readInput :: IO ([Range], [Integer])
 readInput = do
   input <- Txt.IO.readFile "./input/Day05.txt"
   case parse inputParser "Day05.txt" input of
-    Left err  -> do {putStr (errorBundlePretty err); return ([],[]);}
+    -- Error case:
+    Left err  -> ioError $ userError $ errorBundlePretty err
+    -- Success case:
     Right res -> return res
 -- ANCHOR_END: readInput
 
