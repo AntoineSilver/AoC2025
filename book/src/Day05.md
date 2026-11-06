@@ -117,7 +117,12 @@ Which we then use to read the input file:
 
 Note that only the definition of the range parser and the input parser where
 specific to this day, the rest is simply type declaration and some simple piping
-code to make the parser read the file.
+code to make the parser read the file. We can extract this piping into a
+separate module to re-use it for the following days:
+
+```haskell
+{{#include ../../code/Helpers.hs:parseFile}}
+```
 
 ### Simple Solution
 
