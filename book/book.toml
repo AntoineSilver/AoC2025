@@ -21,3 +21,8 @@ after = ["links"]
 
 [preprocessor.theorems]
 command = "python3 preprocessors/theorems.py"
+
+[preprocessor.inlinecode]
+# KaTeX has to run first to not affect $ in code
+after = ["katex"]
+command = "python3 preprocessors/inlinecode.py"
