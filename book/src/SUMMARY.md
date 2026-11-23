@@ -9,3 +9,4 @@
 - [Day 3 - Lobby](./Day03.md)
 - [Day 4 - Printing Department](./Day04.md)
 - [Day 5 - Cafeteria](./Day05.md)
+- [Day 6 - Trash Compactor](./Day06.md)
